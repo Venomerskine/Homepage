@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif; /* A clean sans-serif for body text */
+    background: #fff;
+}
+
+/* GLOBAL SECTION SPACING */
+section {
+    padding: 2rem 1.2rem;
+}
+
+/* ---------------------- */
+/*      ABOUT SECTION     */
+/* ---------------------- */
+
+#about {
+    background-color: #cae6f3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(3, 3, 3, 0.15);
+}
+
+.image-container img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.image-overlay-text {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    color: #fff;
+    font-size: clamp(1.8rem, 7vw, 3rem);
+    font-weight: 600;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+}
+
+.text {
+    max-width: 600px;
+    text-align: center;
+    padding: 0 0.5rem;
+}
+
+.text h2 {
+    font-size: clamp(1.6rem, 6vw, 2.5rem);
+    margin-bottom: 1rem;
+}
+
+.text h2, .image-overlay-text {
+    font-family: 'Merriweather', serif; /* A classic serif for titles */
+    /* ... rest of your existing styling ... */
+}
+
+.text p {
+    font-size: clamp(1rem, 4.5vw, 1.3rem);
+    line-height: 1.45;
+    margin-bottom: 1.3rem;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 2rem;
+}
+
+/* ---------------------- */
+/*        WORK SECTION    */
+/* ---------------------- */
+
+#work {
+    background: #f2f3f3;
+}
+
+#work h2 {
+    font-size: clamp(1.6rem, 6vw, 2.5rem);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.project-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.7rem;
+}
+
+.card {
+    width: 100%;
+    max-width: 360px;
+    border-radius: 10px;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card-image {
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-size: clamp(1.2rem, 5vw, 1.7rem);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: clamp(0.95rem, 4vw, 1.2rem);
+    color: #666;
+    line-height: 1.4;
+}
+
+/* ---------------------- */
+/*      CONTACT SECTION   */
+/* ---------------------- */
+
+#contact {
+    background: #3282b8;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#contact .contact-text {
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: clamp(1.6rem, 6vw, 2.5rem);
+    margin-bottom: 1rem;
+}
+
+#contact p {
+    font-size: clamp(1rem, 4vw, 1.3rem);
+    margin-bottom: 1rem;
+}
+
+#contact address p,
+#contact address a {
+    font-size: clamp(1rem, 4vw, 1.2rem);
+    color: #fff;
+    text-decoration: none;
+    font-style: normal;
+    margin-bottom: 0.6rem;
+}
+
+#contact .icon {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 2.2rem;
+}
+
+/* Contact Section Image */
+#contact img {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* tablet */
+
+@media (min-width: 768px){
+
+    #about {
+        display: grid;
+        grid-template-columns: 40% 60%;
+        align-items: center;
+        background-color: #cae6f3;
+        padding: 3rem 2rem;
+        position: relative;
+    }
+
+    .image-container {
+        position: relative;
+        width: 100%;
+        max-width: none;
+    }
+
+    .text {
+        position: relative;
+        background: #fff;
+        padding: 2rem;
+        text-align: left;
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: 0;
+    }
+
+    .image-overlay-text {
+        position: absolute;
+        bottom: 1.5rem;
+        left: 1.5rem;
+        font-size: clamp(1.8rem, 4vw, 2.8rem);
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .project-cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    .card {
+        width: 45%;
+        max-width: 340px;
+    }
+
+    #contact {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+    }
+}
+
+
+/* Desktop */
+
+@media (min-width: 1024px){
+
+    section{
+        min-height: 80vh;
+    }
+
+    #about{
+        display: flex;
+        flex-direction: row;
+        gap: 0;
+    }
+
+    .image-container, .text{
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .text{
+        background: white;
+    }
+
+    .image-container{
+        width: 40%;
+    }
+
+    .text{
+        width: 60%;
+        height: fit-content;
+        padding: 1em;
+    }
+
+}
